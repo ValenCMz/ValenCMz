@@ -1,51 +1,42 @@
-<h1 align="center">Valentín Caminos Martinez</h1>
-<h3 align="center">Full Stack Developer</h3>
+<p align="center">
+  <img src="https://valencmz.github.io/portfolio/img/kaori-juega.png" width="240" alt="Kaori, mi gatito, jugando con un ovillo" />
+</p>
+
+<h1 align="center">Valentín Caminos Martínez</h1>
+<p align="center">Full stack developer · Tandil, Argentina</p>
 
 <p align="center">
-  Construyendo aplicaciones web modernas con React, TypeScript y backend escalable.
+  <a href="https://valencmz.github.io/portfolio/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/valentin-caminos-martinez-125384236/">LinkedIn</a> ·
+  <a href="mailto:caminosmartinezvalentin@gmail.com">Email</a>
 </p>
 
 ---
 
-## 🚀 Sobre mí
+Soy Valentín, desarrollador full stack de Tandil. Me formé en la UNICEN como Desarrollador de Aplicaciones Informáticas.
 
-Soy desarrollador Full Stack con experiencia en frontend moderno y backend robusto.
-Trabajo con React, TypeScript, Java, Spring Boot, Postgresql.
+Busco sumarme a un equipo como desarrollador full stack o backend, remoto o en Tandil. También tomo proyectos freelance.
 
-Me interesa la arquitectura limpia, la automatización y la integración con IA.
+## En qué trabajo
 
----
+| | |
+|---|---|
+| **Strix Booking** · cofundador de Strix | Turnos online para negocios con agenda, de una o varias sucursales. Java 21, Spring Boot, React, PostgreSQL. |
+| **Gestión de salas** · Porcap, freelance | Reemplazó las planillas de 12 salas y más de 13.000 animales. Ahora suma Planta, para planificar la planta de alimento. En producción, con soporte. |
+| **Estudio CGA** · freelance | Sistema para un estudio jurídico que lleva reclamos de seguros y aéreos: casos, documentos, estados y avisos por email. También hice su sitio. |
+| **Genio Contable** · Productoria | Backend de un chatbot de IA con agentes orquestados. Python, Pydantic AI, Temporal. |
 
-## 🛠️ Tecnologías
+Los casos completos, con videos, están en el [portfolio](https://valencmz.github.io/portfolio/).
 
-### Frontend
-- React
-- TypeScript
-- Next.js
-- TailwindCSS
-- React Native
+## Stack
 
-### Backend
-- Java (Spring)
-- Laravel
-- Node.js
-- REST APIs
+- **Backend:** Java, Spring Boot, PHP, Laravel, Python, Node.js
+- **Frontend:** JavaScript, TypeScript, React, Next.js, Tailwind CSS, React Native
+- **Datos:** PostgreSQL, Redis, DynamoDB, Flyway
+- **Infra:** Docker, nginx, AWS, GitHub Actions
+- **IA:** Pydantic AI, Temporal, LLMs
 
-### DevOps & Cloud
-- Docker
-- AWS
-- GitHub Actions
-- PostgreSQL
-- DynamoDB
-
----
-
-## 📫 Contacto
-
-- LinkedIn: https://www.linkedin.com/in/valentin-caminos-martinez-125384236/
-- Email: caminosmartinezvalentin@gmail.com
-- Portfolio: https://valencmz.github.io/portfolio/
-
----
-
-⭐ Siempre aprendiendo y construyendo.
+<p align="center">
+  <img src="https://valencmz.github.io/portfolio/img/kaori-duerme.png" width="160" alt="Kaori durmiendo" /><br/>
+  <sub>Kaori, mi compañero de escritorio.</sub>
+</p>
