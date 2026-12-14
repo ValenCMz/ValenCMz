@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://valencmz.github.io/portfolio/img/kaori-juega.png" width="240" alt="Kaori, mi gatito, jugando con un ovillo" />
+  <img src="img/kaori-juega.png" width="240" alt="Kaori, mi gatito, jugando con un ovillo" />
 </p>
 
 <h1 align="center">Valentín Caminos Martínez</h1>
@@ -37,6 +37,6 @@ Los casos completos, con videos, están en el [portfolio](https://valencmz.githu
 - **IA:** Pydantic AI, Temporal, LLMs
 
 <p align="center">
-  <img src="https://valencmz.github.io/portfolio/img/kaori-duerme.png" width="160" alt="Kaori durmiendo" /><br/>
+  <img src="img/kaori-duerme.png" width="160" alt="Kaori durmiendo" /><br/>
   <sub>Kaori, mi compañero de escritorio.</sub>
 </p>
